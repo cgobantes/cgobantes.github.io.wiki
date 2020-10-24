@@ -11,7 +11,7 @@ Before that I thought my true vocation was Urbanism: I was an assistant teacher 
 
 Around that time I started an historical investigation about film industry -that ended up in a book- and I left Urbanism behind.
 
-I have ethnographic experience and I love fieldwork. For a year I did research on rural education in remote villages of the mountain range in the North of Chile. I spent another couple of years studying migration and localization decisions among workers of the salmon industry in Chiloé. I was part of a research project about innovation capabilities of _pisco_ grape growers, and worked in the rescue of archaeological heritage in the Atacama Desert.
+I have ethnographic experience and I love doing fieldwork. For a year I did research on rural education in remote villages of the mountain range in the North of Chile. I spent another couple of years studying migration and localization decisions among workers of the salmon industry in Chiloé. I was part of a research project about innovation capabilities of _pisco_ grape growers, and worked in the rescue of archaeological heritage in the Atacama Desert.
 
 I've been through many temporary obsessions reading about the iron and steel industry, technology adoption in agriculture, the export potencial of seaweed, and the technological capabilities of the mining industry. I also studied Chinese for two years.
  
