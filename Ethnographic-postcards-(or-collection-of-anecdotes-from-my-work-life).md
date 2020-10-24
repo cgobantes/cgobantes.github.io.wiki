@@ -7,9 +7,9 @@ Before Datawheel I led for many years the department of evaluation of science an
 
 Before entering the world of consulting I worked in the operations department at a biotechnology consortium. There I had the chance to coordinate research teams and participate in the negotiation of patents in several countries... with which I took a turn for the umpteenth time in my career. I was coming from a business incubator where I worked in the implementation of protocols for training and selecting entrepreneurial ventures (puaj).
 
-Before that I thought my true vocation was urbanism: I was an assistant teacher in Urban Anthropology for 7 years and was in charge of a general formation course in the Architecture Department at the University of Chile. I completed a Masters degree in Urban Development, and participated in several research projects. I still get called as methodological advisor and reviewer for a couple of journals in this field.
+Before that I thought my true vocation was Urbanism: I was an assistant teacher in Urban Anthropology for 7 years and was in charge of a general formation course in the Architecture Department at the University of Chile. I completed a Masters degree in Urban Development, and participated in several research projects. I still get called as methodological advisor and reviewer for a couple of journals in this field.
 
-Around that time I started an historical investigation about film industry -that ended up in a book- and I let urbanism behind.
+Around that time I started an historical investigation about film industry -that ended up in a book- and I let Urbanism behind.
 
 I have ethnographic experience and I love fieldwork. For a year I did research on rural education in remote villages of the mountain range in the North of Chile. I spent another couple of years studying migration and localization decisions among the workers of the salmon industry in Chiloé. I was part of a research project about innovation capabilities of _pisco_ grape growers, and worked in the rescue of archaeological heritage in the Atacama Desert.
 
