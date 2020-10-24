@@ -17,7 +17,7 @@ I've been through many temporary obsessions reading about the iron and steel ind
  
 I can hardly remember the times when my passion was structural linguistics, or the colonial history of port cities, or when I worked as a language teacher at a men's prison, in market research about television consumption, or in environmental impact evaluation of industrial projects. I also spent a brief time in Government working in the Ministry of Education with the Professor who was my first mentor.
 
-Besides my job, I write chronicles of all my travels. I'm starting a naturalist journal and an erotic comic, and I write short adventure stories of a 19th-century cartographer. I keep a quarantine journal and compulsively write in several subject notebooks at the same time. I  love watercolors, drawing sailing boats, and inventing stories for my nephews. For fifteen years I played classical piano, I went on tour to Mexico with an _estudiantina_, and I'm planning a series of illustrated tales of operas with orientalist themes. I dream about visiting Congo.
+Besides my job, I write chronicles of all my travels. I'm starting a naturalist journal and an erotic comic, and I write short adventure stories of a 19th-century cartographer. I keep a quarantine journal and compulsively write in several subject notebooks at the same time. I  love watercolors, drawing sailing boats, and inventing stories for my nephews. For fifteen years I played classical piano, I went on tour to Mexico singing in an _estudiantina_, and I'm planning a series of illustrated tales of operas with orientalist themes. I dream about visiting Congo.
 
 # Postcards of my work life
 
