@@ -7,7 +7,7 @@ Before Datawheel I led for many years the department of evaluation of science an
 
 Before entering the world of consulting I worked for the COO of a biotechnology consortium. There I had the chance to coordinate research teams and participate in the negotiation of patents in several countries... with which I took a turn for the umpteenth time in my career. I was coming from a business incubator where I worked in the implementation of protocols for training and selecting entrepreneurial ventures (puaj).
 
-Before that I thought my true vocation was Urbanism: I was an assistant teacher in Urban Anthropology for 7 years and was in charge of a general formation course in the Architecture Department at the University of Chile. I completed a Masters degree in Urban Development, and participated in several research projects. I still get called as methodological advisor and reviewer for a couple of journals in this field.
+Before that I thought my true vocation was Urbanism: I was an assistant teacher in Urban Anthropology for 7 years and was in charge of an elective course in the Architecture Department at the University of Chile. I completed a Masters degree in Urban Development, and participated in several research projects. I still get called as methodological advisor and reviewer for a couple of journals in this field.
 
 Around that time I started an historical investigation about film industry -that ended up in a book- and I left Urbanism behind.
 
