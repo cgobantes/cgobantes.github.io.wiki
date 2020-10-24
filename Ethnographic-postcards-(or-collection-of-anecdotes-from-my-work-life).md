@@ -1,5 +1,5 @@
 # CV
-Since late 2016 I work at Datawheel. I entered as a qualitative researcher in the DataChile project and somehow I became responsible of coordinating the project's operations. Today I basically work selling data integration and visualization platforms, writing proposals, and managing clients. I've managed a few design projects in which I've had fun participating in user research. I recently became a partner and have been trying to help set up some sort of Project Management Office.
+Since late 2016 I work at Datawheel. I entered as a qualitative researcher for the DataChile project and somehow I became responsible of coordinating the project's operations. Today I basically work selling data integration and visualization platforms, writing proposals, and managing clients. I've managed a few design projects in which I've had fun participating in user research. I recently became a partner and have been trying to help set up some sort of Project Management Office.
 
 I'm motivated by the fact that my job is not at all monotonous and I enjoy diving into different topics with every project. I'm always looking for a new challenge, even if this implies struggling to open new spaces. I would love to contribute more in project planning and management, or support content design teams in better understanding user needs.
 
