@@ -24,7 +24,7 @@ Besides my job, I write chronicles of all my travels. I'm starting a naturalist 
 ## Pantomime with a former candidate for the Presidency of Uruguay
 ## The Rural Drinking Water route
 ## What am I doing here: the Latin American open data community
-## Promoter-host at the launch of DataChile
+## Promotion girl at the launch of DataChile
 ## The STS network
 ## Hunting contacts at mining events
 ## Dinner at Cap Ducal
