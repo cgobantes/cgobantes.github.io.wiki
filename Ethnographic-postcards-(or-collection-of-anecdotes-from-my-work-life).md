@@ -11,7 +11,7 @@ Around that time I started an historical investigation about film industry -that
 
 I have ethnographic experience and I love doing fieldwork (or maybe I just love being on the road and pretending to live different lives). For a year I did research on rural education in remote villages of the mountain range in the North of Chile. I spent another couple of years studying migration and localization decisions among workers of the salmon industry in Chiloé. I was part of a research project about innovation capabilities of _pisco_ grape growers, and worked in the rescue of archaeological heritage in the Atacama Desert.
 
-I've been through many temporary obsessions reading about the iron and steel industry, technology adoption in agriculture, the export potential of seaweed, or the linkages between traditional knowledge and intellectual property. I also studied Chinese for two years in Chile, and for another year in Argentina (I lived in Buenos Aires for two years). My Chinese stinks.
+I've been through many temporary obsessions reading about the iron and steel industry, technology adoption in agriculture, the export potential of seaweed, or the linkages between traditional knowledge and intellectual property. I also studied Chinese for two years in Chile and for another year in Argentina (I lived in Buenos Aires for two years).
  
 I can hardly remember the times when my passion was structural linguistics or the colonial history of port cities, or when I worked as a language teacher at a men's prison, in market research about television consumption in middle-class families, or in environmental impact evaluation of industrial projects. I also spent a brief time in Government working at the Ministry of Education.
 
